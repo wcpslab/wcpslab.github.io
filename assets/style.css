@@ -408,3 +408,23 @@ p{margin:0 0 1rem}
 .tab.is-on{color:var(--accent); border-bottom-color:var(--accent)}
 .tabpanel[hidden]{display:none}
 .tabpanel > .section:first-child{padding-top:52px}
+
+/* 수상 항목 뉴스 링크 배지 */
+.news-link{
+  display:inline-block;
+  margin-left:6px;
+  padding:1px 9px;
+  font-size:.78em;
+  font-weight:700;
+  line-height:1.6;
+  border-radius:999px;
+  background:rgba(37,99,235,.12);
+  color:#2563eb;
+  text-decoration:none;
+  vertical-align:middle;
+  transition:background .15s, color .15s;
+}
+.news-link:hover{
+  background:#2563eb;
+  color:#fff;
+}
