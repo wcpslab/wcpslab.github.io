@@ -429,13 +429,13 @@ p{margin:0 0 1rem}
   color:#fff;
 }
 
-/* 현재 연구원 목록: 3열 + 넓은 간격 */
 .people.current {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 48px 40px;
-  max-width: 760px;          /* 900px → 760px */
+  max-width: 1030px;         /* 4열에서 카드 폭 약 227px */
   margin: 48px auto 0;
 }
+
 @media (max-width: 960px) {
   .people.current {
     grid-template-columns: repeat(2, 1fr);
