@@ -432,9 +432,9 @@ p{margin:0 0 1rem}
 /* 현재 연구원 목록: 3열 + 넓은 간격 */
 .people.current {
   grid-template-columns: repeat(3, 1fr);
-  gap: 48px 40px;            /* 세로 48px, 가로 40px */
-  max-width: 900px;          /* 카드가 너무 커지지 않게 */
-  margin: 48px auto 0;       /* 제목과의 간격 + 가운데 정렬 */
+  gap: 48px 40px;
+  max-width: 760px;          /* 900px → 760px */
+  margin: 48px auto 0;
 }
 @media (max-width: 960px) {
   .people.current {
